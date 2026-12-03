@@ -5,7 +5,7 @@
 
 
 
-- 📚🛠️  Currently learning: **Svelte**
+- 📚🛠️  Currently learning: **Java**
 - 🎮 See the games I made: **[My Itch.io Page](https://yankiates.itch.io/)**
 - 📫 How to reach me **yanki.ates08@gmail.com**
 
