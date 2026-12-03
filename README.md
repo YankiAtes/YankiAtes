@@ -15,11 +15,13 @@
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
--JavaScript
--Svelte
--HTML and CSS
--Google Firebase Database
--C#
--Unity Game Engine
--Visual Studio
+<p>-JavaScript</p>
+<p>-Svelte</p>
+<p>-HTML and CSS</p>
+<p>-Google Firebase Database</p>
+<p>-C#</p>
+<p>-Unity Game Engine</p>
+<p>Visual Studio</p>
+
+
 
