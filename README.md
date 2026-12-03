@@ -21,7 +21,7 @@
 <p>-Google Firebase Database</p>
 <p>-C#</p>
 <p>-Unity Game Engine</p>
-<p>Visual Studio</p>
+<p>-Visual Studio</p>
 
 
 
